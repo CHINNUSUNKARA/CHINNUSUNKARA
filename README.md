@@ -3,8 +3,10 @@
 **Full Stack Developer** building fast, scalable web applications with the MERN stack, TypeScript and Next.js.
 
 - 🔭 Currently building EdTech and business-management platforms
-- 🌱 Learning more about system design, cloud deployment and testing
-- 💬 Ask me about React, Node.js, Express and MongoDB
+- ☁️ Deploying and running apps on AWS
+- 🧪 Writing end-to-end test automation with Playwright
+- 🌱 Learning more about system design and scalable architectures
+- 💬 Ask me about React, Node.js, Express, MongoDB, AWS and Playwright
 - 🌐 Portfolio: [varunkumarsunkara.com](https://varunkumarsunkara.com)
 
 ---
@@ -24,6 +26,12 @@
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+
+**Cloud**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=FF9900)
+
+**Testing & Automation**
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 
 **Tools & Deployment**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
