@@ -53,8 +53,12 @@
 
 ### 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=CHINNUSUNKARA&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CHINNUSUNKARA&layout=compact&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg">
+  <img src="stats-light.svg" alt="GitHub stats including private repositories">
+</picture>
+
+- 🔒 These stats include private repos, where most of my work lives.
 
 ---
 
