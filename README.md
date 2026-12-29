@@ -11,14 +11,12 @@
 <a href="https://varunkumarsunkara.com/#contact"><img src="https://img.shields.io/badge/Contact-3d5573?style=for-the-badge" alt="Contact"></a>
 </p>
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top"><h3>540+</h3><sub>Playwright end-to-end tests written</sub></td>
-<td width="25%" align="center" valign="top"><h3>3 years</h3><sub>building for the web</sub></td>
-<td width="25%" align="center" valign="top"><h3>4,900+</h3><sub>GitHub contributions</sub></td>
-<td width="25%" align="center" valign="top"><h3>AWS</h3><sub>deploys that run only after tests pass</sub></td>
-</tr>
-</table>
+<p align="center">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/proof-mobile.svg">
+<img src="assets/proof.svg" width="100%" alt="540+ Playwright end-to-end tests written. 3 years building for the web. 4,900+ GitHub contributions. Tested before every AWS deploy.">
+</picture>
+</p>
 
 I'm a Software Engineer at University Hub, working on education platforms from the data model to the screen. I build features with React, TypeScript and Node.js, write the Playwright and API tests that check them, and run the GitHub Actions pipelines that deploy them to AWS.
 

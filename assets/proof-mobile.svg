@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="540+ Playwright end-to-end tests written. 3 years building for the web. 4,900+ GitHub contributions. Tested before every AWS deploy." font-family="Inter Tight,Inter,Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="598" height="278" rx="16" fill="#f6f9fc" stroke="#d3dee9" stroke-width="2"/>
+<path d="M300 28V252" stroke="#d3dee9" stroke-width="2"/>
+<path d="M28 140H572" stroke="#d3dee9" stroke-width="2"/>
+<text x="150.0" y="67.2" font-size="40" font-weight="700" fill="#1b3350" text-anchor="middle" letter-spacing="-0.5">540+</text>
+<text x="150.0" y="105.0" font-size="23" font-weight="400" fill="#4d6480" text-anchor="middle" letter-spacing="0">Playwright tests written</text>
+<text x="450.0" y="67.2" font-size="40" font-weight="700" fill="#1b3350" text-anchor="middle" letter-spacing="-0.5">3 years</text>
+<text x="450.0" y="105.0" font-size="23" font-weight="400" fill="#4d6480" text-anchor="middle" letter-spacing="0">building for the web</text>
+<text x="150.0" y="207.2" font-size="40" font-weight="700" fill="#1b3350" text-anchor="middle" letter-spacing="-0.5">4,900+</text>
+<text x="150.0" y="245.0" font-size="23" font-weight="400" fill="#4d6480" text-anchor="middle" letter-spacing="0">GitHub contributions</text>
+<text x="450.0" y="207.2" font-size="40" font-weight="700" fill="#1b3350" text-anchor="middle" letter-spacing="-0.5">Tested</text>
+<text x="450.0" y="245.0" font-size="23" font-weight="400" fill="#4d6480" text-anchor="middle" letter-spacing="0">before every AWS deploy</text>
+</svg>
