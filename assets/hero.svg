@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Varun Kumar Sunkara. I build, test and ship full-stack platforms." font-family="Inter Tight,Inter,Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif">
+<style>.p{stroke-dasharray:1;animation:d 2.4s ease-out both}@keyframes d{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect x="0" y="0" width="1200" height="400" rx="20" fill="#e3edf8" />
+<text x="56" y="132" font-size="104" font-weight="700" fill="#1b3350" text-anchor="start" letter-spacing="-4">Varun Kumar Sunkara</text>
+<text x="60" y="190" font-size="34" font-weight="400" fill="#4d6480" text-anchor="start" letter-spacing="0">I build, test and ship full-stack platforms.</text>
+<path d="M72 286H1200" stroke="#2f6db5" stroke-width="6" opacity=".25"/><path class="p" pathLength="1" d="M72 286H1200" stroke="#2f6db5" stroke-width="6"/>
+<circle cx="72" cy="286" r="17" fill="#2f6db5"/>
+<path d="M65 286l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="338" font-size="28" font-weight="700" fill="#1b3350" text-anchor="start" letter-spacing="0">Build</text>
+<text x="56" y="368" font-size="23" font-weight="400" fill="#4d6480" text-anchor="start" letter-spacing="0">React, Node.js</text>
+<circle cx="362" cy="286" r="17" fill="#2f6db5"/>
+<path d="M355 286l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="346" y="338" font-size="28" font-weight="700" fill="#1b3350" text-anchor="start" letter-spacing="0">Test</text>
+<text x="346" y="368" font-size="23" font-weight="400" fill="#4d6480" text-anchor="start" letter-spacing="0">Playwright</text>
+<circle cx="652" cy="286" r="17" fill="#2f6db5"/>
+<path d="M645 286l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="636" y="338" font-size="28" font-weight="700" fill="#1b3350" text-anchor="start" letter-spacing="0">Package</text>
+<text x="636" y="368" font-size="23" font-weight="400" fill="#4d6480" text-anchor="start" letter-spacing="0">Docker</text>
+<circle cx="942" cy="286" r="17" fill="#2f6db5"/>
+<path d="M935 286l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="926" y="338" font-size="28" font-weight="700" fill="#1b3350" text-anchor="start" letter-spacing="0">Deploy</text>
+<text x="926" y="368" font-size="23" font-weight="400" fill="#4d6480" text-anchor="start" letter-spacing="0">AWS</text>
+</svg>

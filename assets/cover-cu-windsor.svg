@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="Application steps leading to a payment verified by Stripe webhook" font-family="Inter Tight,Inter,Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="798" height="438" rx="16" fill="#f6f9fc" stroke="#d3dee9" stroke-width="2"/>
+<rect x="56" y="52" width="330" height="336" rx="14" fill="#fff" stroke="#d3dee9" stroke-width="2"/>
+<text x="86" y="104" font-size="30" font-weight="700" fill="#1b3350" text-anchor="start" letter-spacing="0">Application</text>
+<circle cx="102" cy="156" r="15" fill="#1b3350"/>
+<path d="M95 156l5 5 9-10" fill="none" stroke="#f6f9fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="165" font-size="27" font-weight="400" fill="#1b3350" text-anchor="start" letter-spacing="0">Your details</text>
+<circle cx="102" cy="214" r="15" fill="#1b3350"/>
+<path d="M95 214l5 5 9-10" fill="none" stroke="#f6f9fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="223" font-size="27" font-weight="400" fill="#1b3350" text-anchor="start" letter-spacing="0">Program</text>
+<circle cx="102" cy="272" r="15" fill="#1b3350"/>
+<path d="M95 272l5 5 9-10" fill="none" stroke="#f6f9fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="281" font-size="27" font-weight="400" fill="#1b3350" text-anchor="start" letter-spacing="0">Documents</text>
+<rect x="86" y="314" width="270" height="50" rx="10" fill="#2f6db5" />
+<text x="221" y="348" font-size="26" font-weight="700" fill="#f6f9fc" text-anchor="middle" letter-spacing="0">Pay fee</text>
+<path d="M386 339H452" stroke="#2f6db5" stroke-width="5"/>
+<path d="M452 92h292v262l-24.300 18-24.300-18-24.300 18-24.300-18-24.300 18-24.300-18-24.300 18-24.300-18-24.300 18-24.300-18-24.300 18-24.700-18z" fill="#1b3350"/>
+<circle cx="598" cy="164" r="36" fill="#2f6db5"/>
+<path d="M584 164l10 10 18-20" fill="none" stroke="#f6f9fc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="598" y="246" font-size="34" font-weight="700" fill="#f6f9fc" text-anchor="middle" letter-spacing="-0.5">Payment verified</text>
+<text x="598" y="284" font-size="25" font-weight="400" fill="#c9d8e8" text-anchor="middle" letter-spacing="0">by Stripe webhook</text>
+</svg>
